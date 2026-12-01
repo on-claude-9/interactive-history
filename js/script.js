@@ -1,3 +1,4 @@
+/*
 var song;
 var amplitude;
 
@@ -25,3 +26,4 @@ function draw ()
     background(level * 50);
     console.log(level);
 }
+*/
