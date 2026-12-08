@@ -1,4 +1,143 @@
-:root
+/*
+  VARIABLES
+  - Color de fondo
+  - Color de texto
+  - Color de acento
+  - Tipografía básica
+  - Tamaños tipografía
+*/
+
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+
+  --color-background: #FFFFFF;
+  --color-text: #000000;
+  --color-accent: #54A7FF;
+
+  --color-barcelona: #FFFFFF;    
+}
+
+/*
+  SELECTOR UNIVERSAL
+  - 
+*/
+
+* {
+  box-sizing: border-box;
+}
+
+
+/*
+  BODY
+  - Margen de 0
+  - Se asignan los valores default (background y color de texto
+*/
+body {
+  margin: 0;
+
+  background-color: var(--color-background);
+  color: var(--color-text);
+
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+}
+
+/*
+  JERARQUÍA
+  - Define cosas generales y despues cosas especificas entre h1 y h2, los cuales se utilizan para titulos en el documento HTML
+  - Define que quiero tener los parrafos bien definidos dentro de p
+*/
+h1,h2
 {
-    scroll-behavior: smooth;
+  font-family: "pangolin", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  text-align: center;
+}
+
+h1
+{
+  font-size: 8rem;
+  padding: 10%;
+}
+
+h2
+{
+  font-size: 4rem;
+}
+
+p
+{
+  text-indent: 50px;
+  font-size: 1rem;
+}
+
+#barcelona
+{
+    padding: 5%;
+
+    background-color: var(--color-barcelona);
+    color: #FFFFFF;
+
+    transition: background-color 1000ms linear;
+}
+
+#barcelona:hover
+{
+    background-color: #5a5a5a;
+
+    transition: background-color 1000ms linear;
+
+    --color-barcelona:#5a5a5a;
+}
+
+
+
+/*
+  LINKS
+  - El color de acento identifica enlaces
+*/
+
+a {
+  color: var(--color-accent);
+}
+
+
+/*
+  CONTENEDOR PRINCIPAL
+  width:
+  ocupa una proporción del espacio disponible.
+
+  max-width:
+  evita que el contenido crezca demasiado.
+
+  margin: 0 auto:
+  distribuye el espacio horizontal y centra la caja.
+*/
+
+main {
+  width: 65%;
+  min-width: 290px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+
+/*
+  ESPACIADO BÁSICO
+*/
+
+main,
+footer {
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+  padding-top: 2em;
+}
+
+img {
+  max-width: 250px;
 }
