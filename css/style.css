@@ -8,38 +8,20 @@
 */
 
 :root {
-    font-family: Arial, Helvetica, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
 
   --color-background: #FFFFFF;
+  --color-background-alt: #000000;
+
   --color-text: #000000;
+  --color-text-alt: #FFFFFF;
+
+  --color-barcelona: #4e4e4e;
+
   --color-accent: #54A7FF;
 
-  --color-barcelona: #FFFFFF;    
-}
-
-/*
-  SELECTOR UNIVERSAL
-  - 
-*/
-
-* {
-  box-sizing: border-box;
-}
-
-
-/*
-  BODY
-  - Margen de 0
-  - Se asignan los valores default (background y color de texto
-*/
-body {
-  margin: 0;
-
-  background-color: var(--color-background);
-  color: var(--color-text);
-
-  font-family: var(--font-family-base);
-  font-size: var(--font-size-body);
+  --color-gradient1: var(--color-background);
+  --color-gradient2: var(--color-background-alt);
 }
 
 /*
@@ -73,35 +55,101 @@ p
   font-size: 1rem;
 }
 
+/*
+  BODY
+  - Margen de 0
+  - Se asignan los valores default (background y color de texto
+*/
+body {
+  margin: 0;
+
+  background-color: var(--color-background);
+  color: var(--color-text);
+  
+  transition: all 0.5s ease;
+}
+
+body.dark-theme
+{
+  --color-background: var(--color-background-alt);
+  --color-text: var(--color-text-alt);
+
+  --color-gradient1: var(--color-background-alt);
+  --color-gradient2: #FFFFFF;
+}
+
 #barcelona
 {
-    padding: 5%;
-
-    background-color: var(--color-barcelona);
-    color: #FFFFFF;
-
-    transition: background-color 1000ms linear;
+  padding: 5%;
+  background-color: var(--color-background);
+  color: var(--color-background);
+    
+  transition: all 0.5s ease;
 }
 
 #barcelona:hover
 {
-    background-color: #5a5a5a;
-
-    transition: background-color 1000ms linear;
-
-    --color-barcelona:#5a5a5a;
+  background-color: var(--color-barcelona);
+  color: #FFFFFF;
 }
 
+#historia
+{
+  padding: 5%;
+    
+  background: var(--color-background);
+  background: linear-gradient(180deg, var(--color-gradient1) 0%, var(--color-gradient2) 100%);
+  padding-bottom: 32px;
 
+  margin: 0px;
+
+  transition: all 0.5s ease;
+}
+
+#conclusion
+{
+  padding: 5%;
+
+  background-color: var(--color-gradient2);
+  color: var(--color-gradient1);
+
+  transition: all 0.5s ease;
+
+  margin-bottom: 0px;
+}
+
+footer
+{
+  background-color: var(--color-gradient2);
+}
+
+nav
+{
+  padding: 5px;
+  position: sticky;
+  top: 0;
+  text-align: center;
+}
 
 /*
-  LINKS
+  LINKS Y BOTONES
   - El color de acento identifica enlaces
 */
 
 a {
   color: var(--color-accent);
 }
+
+button
+{
+  background-color: #000000;
+  color: #FFFFFF;
+
+  border-color: #000000;
+  border-radius: 20%;
+  cursor: pointer;
+}
+
 
 
 /*
@@ -122,7 +170,6 @@ main {
   max-width: 1240px;
   margin: 0 auto;
 }
-
 
 /*
   ESPACIADO BÁSICO
